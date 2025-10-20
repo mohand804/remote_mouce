@@ -59,5 +59,6 @@ flutter run
 
 - For trusted networks only; add WSS/auth for production use
 - The server code lives in `server/server.py`
+- 
 ![WhatsApp Image 2025-10-20 at 07 46 22_a1a1479e](https://github.com/user-attachments/assets/6ccc5fb6-2b06-43b0-bd71-3b65bb328987)
 ![WhatsApp Image 2025-10-20 at 07 46 22_431c60df](https://github.com/user-attachments/assets/f8f6edd1-0ea2-4861-a6d6-6e9ddf0bcebd)
